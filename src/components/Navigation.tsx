@@ -3,10 +3,22 @@
 import React, { useState } from 'react';
 import { Menu, X, Instagram } from 'lucide-react';
 import { siteContent } from '@/data/content';
+import { isFeatureEnabled } from '@/data/featureFlags';
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const { navigation } = siteContent;
+  const { navigation, site } = siteContent;
+
+  // Create Instagram URL from the @benhamine handle
+  const instagramUrl = `https://www.instagram.com/${site.instagram.replace('@', '')}`;
+
+  // Filter navigation links based on feature flags
+  const visibleLinks = navigation.links.filter(link => {
+    if (link.href === '#prints') {
+      return isFeatureEnabled('enablePrints');
+    }
+    return true;
+  });
 
   return (
     <nav className="bg-white text-gray-800 p-4 fixed w-full top-0 z-50">
@@ -19,7 +31,7 @@ export default function Navigation() {
         
         {/* Desktop Navigation */}
         <div className="hidden md:flex items-center space-x-8">
-          {navigation.links.map((link) => (
+          {visibleLinks.map((link) => (
             <a 
               key={link.href}
               href={link.href} 
@@ -29,7 +41,9 @@ export default function Navigation() {
             </a>
           ))}
           <a 
-            href="#" 
+            href={instagramUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="ml-4 text-gray-800 hover:text-gray-500 transition-colors"
             aria-label="Instagram"
           >
@@ -50,7 +64,7 @@ export default function Navigation() {
       {isMenuOpen && (
         <div className="md:hidden bg-white border-t border-gray-200">
           <div className="flex flex-col space-y-4 p-4">
-            {navigation.links.map((link) => (
+            {visibleLinks.map((link) => (
               <a 
                 key={link.href}
                 href={link.href} 
@@ -61,7 +75,9 @@ export default function Navigation() {
               </a>
             ))}
             <a 
-              href="#" 
+              href={instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center space-x-2 text-gray-800 hover:text-gray-500 transition-colors"
               onClick={() => setIsMenuOpen(false)}
             >

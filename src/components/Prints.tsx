@@ -20,7 +20,6 @@ export default function Prints() {
           <h2 className="text-3xl font-light text-gray-800 mb-4 tracking-wider">
             {prints.title}
           </h2>
-          <div className="w-12 h-0.5 bg-gray-300 mx-auto mb-6"></div>
           <p className="text-gray-500 max-w-2xl mx-auto text-sm leading-relaxed font-light">
             {prints.description}
           </p>

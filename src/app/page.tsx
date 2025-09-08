@@ -9,8 +9,9 @@ import About from '@/components/About';
 import Contact from '@/components/Contact';
 import ProjectModal from '@/components/ui/Modal';
 import { Project } from '@/data/projects';
+import { isFeatureEnabled } from '@/data/featureFlags';
 
-export default function Home() {
+export default function HomePage() {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
 
   const handleProjectSelect = (project: Project) => {
@@ -27,7 +28,10 @@ export default function Home() {
       <div className="pt-16">
         <Hero />
         <Portfolio onProjectSelect={handleProjectSelect} />
-        <Prints />
+        
+        {/* Prints section - only show if feature is enabled */}
+        {isFeatureEnabled('enablePrints') && <Prints />}
+        
         <About />
         <Contact />
       </div>
@@ -35,7 +39,7 @@ export default function Home() {
       {selectedProject && (
         <ProjectModal 
           project={selectedProject} 
-          onClose={handleCloseModal} 
+          onClose={handleCloseModal}
         />
       )}
     </div>

@@ -7,35 +7,39 @@ export default function About() {
   const { about } = siteContent;
 
   return (
-    <section id="about" className="py-24 bg-white">
-      <div className="max-w-4xl mx-auto px-4">
-        <div className="grid md:grid-cols-2 gap-12 items-center">
+    <section id="about" className="py-24 bg-gray-50">
+      <div className="max-w-6xl mx-auto px-4">
+        <div className="grid lg:grid-cols-2 gap-16 items-start">
+          {/* Portrait */}
           <div>
-            <img 
-              src={about.image} 
-              alt="Ben Frye" 
-              className="rounded-sm shadow-lg transition-transform duration-300 hover:scale-105"
-            />
+            <div className="relative">
+              <img 
+                src={about.image} 
+                alt="Ben Frye"
+                className="w-full max-w-md mx-auto rounded-sm shadow-sm"
+              />
+              {/* Photo Credit */}
+              <div className="mt-4 text-center">
+                <p className="text-xs text-gray-500 font-light tracking-wide">
+                  {about.imageCredit}
+                </p>
+              </div>
+            </div>
           </div>
+          
+          {/* Bio Content with Header */}
           <div>
-            <h2 className="text-3xl font-normal mb-8 text-gray-800 tracking-wide">
+            {/* About Header - now inline with content */}
+            <h2 className="text-3xl font-normal text-gray-800 mb-8 tracking-wide">
               {about.title}
             </h2>
-            <div className="prose prose-lg text-gray-600">
+            
+            <div className="space-y-6">
               {about.bio.map((paragraph, index) => (
-                <p key={index} className="mb-6 text-sm leading-relaxed font-normal">
+                <p key={index} className="text-gray-600 leading-relaxed font-normal">
                   {paragraph}
                 </p>
               ))}
-              
-              <h3 className="text-sm font-medium mb-4 text-gray-800 tracking-widest uppercase">
-                {about.exhibitions.title}
-              </h3>
-              <ul className="space-y-2 text-xs text-gray-500 font-normal">
-                {about.exhibitions.items.map((item, index) => (
-                  <li key={index}>• {item}</li>
-                ))}
-              </ul>
             </div>
           </div>
         </div>

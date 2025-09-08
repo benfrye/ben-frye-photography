@@ -5,7 +5,7 @@ export const siteContent = {
     description: "Street Photography & Live Music - Capturing authentic moments in urban environments and music venues.",
     author: "Ben Frye",
     email: "contact@benfryephoto.com",
-    instagram: "@benfryephoto",
+    instagram: "@benhamine",
     domain: "benfryephoto.com"
   },
 
@@ -23,9 +23,6 @@ export const siteContent = {
 
   // Hero section
   hero: {
-    title: "Ben Frye",
-    subtitle: "Street Photography & Live Music",
-    description: "Capturing authentic moments in urban environments and music venues. Each frame documents genuine human connections and cultural experiences.",
     ctaButtons: [
       { label: "View Work", href: "#portfolio", variant: "primary", icon: "eye" },
       { label: "Shop Prints", href: "#prints", variant: "secondary", icon: "printer" }
@@ -35,7 +32,7 @@ export const siteContent = {
   // Portfolio section
   portfolio: {
     title: "Selected Work",
-    description: "A curated collection spanning street photography, live music documentation, and public events. Click to explore each series in detail."
+    description: "A curated collection of photographic work. Click to explore each series in detail."
   },
 
   // Prints section  
@@ -50,25 +47,18 @@ export const siteContent = {
 
   // About section
   about: {
-    title: "About Ben",
+    title: "About",
     bio: [
       "Ben Frye (he/him) is a Charlottesville-based photographer exploring the intersections of place, community, and social infrastructure. His work focuses on independent and often precarious spaces such as music venues, grassroots art spaces, DIY hubs, and communal markets, where culture, activism, and self-expression take shape."
     ],
-    exhibitions: {
-      title: "Recent Exhibitions",
-      items: [
-        "[Group Show Name] - [Venue] - [Year]",
-        "[Artist Exchange] - [Location] - [Year]", 
-        "[Exhibition Name] - [Gallery] - [Year]"
-      ]
-    },
-    image: "/images/about/ben-photo.jpg"
+    image: "/images/about/ben-photo.jpg",
+    imageCredit: "Photo by Sarah Cramer Shields"
   },
 
   // Contact section
   contact: {
     title: "Get In Touch",
-    description: "Interested in commissioning work, purchasing prints, or collaborating on a project? I'd love to hear from you.",
+    description: "Have a question or want to get in touch? I'd love to hear from you.",
     form: {
       namePlaceholder: "Name",
       emailPlaceholder: "Email", 
