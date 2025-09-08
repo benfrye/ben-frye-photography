@@ -14,7 +14,7 @@ export default function About() {
             <img 
               src={about.image} 
               alt="Ben Frye" 
-              className="rounded-sm shadow-lg grayscale hover:grayscale-0 transition-all duration-500"
+              className="rounded-sm shadow-lg transition-transform duration-300 hover:scale-105"
             />
           </div>
           <div>

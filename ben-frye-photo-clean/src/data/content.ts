@@ -52,9 +52,7 @@ export const siteContent = {
   about: {
     title: "About Ben",
     bio: [
-      "Street photographer specializing in capturing the authentic energy of urban life and live music scenes. My work focuses on genuine human moments and the cultural experiences that define our communities.",
-      "Having participated in several group shows and artist exchanges, I believe in the power of photography to document and celebrate the vibrant life happening all around us.",
-      "When I'm not wandering the streets with my camera, you'll find me at local venues capturing the raw energy of live performances and the connection between artists and their audiences."
+      "Ben Frye (he/him) is a Charlottesville-based photographer exploring the intersections of place, community, and social infrastructure. His work focuses on independent and often precarious spaces such as music venues, grassroots art spaces, DIY hubs, and communal markets, where culture, activism, and self-expression take shape."
     ],
     exhibitions: {
       title: "Recent Exhibitions",
@@ -64,7 +62,7 @@ export const siteContent = {
         "[Exhibition Name] - [Gallery] - [Year]"
       ]
     },
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop"
+    image: "/images/about/ben-photo.jpg"
   },
 
   // Contact section

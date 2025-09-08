@@ -32,7 +32,7 @@ export default function Prints() {
               <img 
                 src={print.image} 
                 alt={print.title}
-                className="w-full h-80 object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                className="w-full h-80 object-cover transition-transform duration-300 group-hover:scale-105"
               />
               <div className="p-8">
                 <h3 className="text-lg font-light mb-6 text-gray-800 tracking-wide">

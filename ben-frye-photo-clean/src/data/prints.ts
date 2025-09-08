@@ -36,7 +36,7 @@ export const availablePrints: Print[] = [
   {
     id: 1,
     title: "Downtown Energy",
-    image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=600&h=900&fit=crop",
+    image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=600&h=900&fit=crop&sat=-100",
     sizes: printSizes,
     inStock: true,
     category: "Street Photography",
@@ -45,7 +45,7 @@ export const availablePrints: Print[] = [
   {
     id: 2,
     title: "Concert Moment",
-    image: "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&h=900&fit=crop", 
+    image: "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&h=900&fit=crop&sat=-100", 
     sizes: printSizes,
     inStock: true,
     category: "Music Photography",

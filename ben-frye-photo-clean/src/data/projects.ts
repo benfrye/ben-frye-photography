@@ -3,6 +3,7 @@ export interface Project {
   title: string;
   category: string;
   description: string;
+  heroImage: string;
   images: string[];
   year: string;
   slug?: string;
@@ -11,54 +12,30 @@ export interface Project {
 export const portfolioProjects: Project[] = [
   {
     id: 1,
-    title: "Street Life",
-    category: "Street Photography",
-    description: "Capturing the raw energy and authentic moments of urban life",
+    title: "Through This, To That",
+    category: "Gallery Show",
+    description: "These pieces explore the changing landscape of communal spaces in Charlottesville through photography. Focusing on active gatherings, disappearing venues, and the remains of lost spaces, it reflects on how communities adapt, re-form, or fade. The resulting images offer a momentary glimpse into the city’s shifting social infrastructure.",
+    heroImage: "/images/portfolio/through-this-to-that/Spectator.jpg",
     images: [
-      "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1514565131-fce0801e5785?w=800&h=600&fit=crop"
+      "/images/portfolio/through-this-to-that/Reseeding.jpg",
+      "/images/portfolio/through-this-to-that/Performers_I.jpg",
+      "/images/portfolio/through-this-to-that/Performers_II.jpg",
+      "/images/portfolio/through-this-to-that/Performers_III.jpg",
+      "/images/portfolio/through-this-to-that/Bubbles.jpg",
+      "/images/portfolio/through-this-to-that/Printing.jpg",
+      "/images/portfolio/through-this-to-that/Burning.jpg",
+      "/images/portfolio/through-this-to-that/Leviathan.jpg",
+      "/images/portfolio/through-this-to-that/I_Do_the_Work_--_Pickles.jpg",
+      "/images/portfolio/through-this-to-that/Magnolia_Leaves.jpg",
+      "/images/portfolio/through-this-to-that/Spectator.jpg",
+      "/images/portfolio/through-this-to-that/All_Seeing_Eye_--_Jaguardini.jpg",
+      "/images/portfolio/through-this-to-that/Partygoers_I.jpg",
+      "/images/portfolio/through-this-to-that/Partygoers_II.jpg",
+      "/images/portfolio/through-this-to-that/Partygoers_III.jpg",
+      "/images/portfolio/through-this-to-that/Partygoers_IV.jpg",
+      "/images/portfolio/through-this-to-that/Partygoers_V.jpg"
     ],
     year: "2024",
     slug: "street-life"
-  },
-  {
-    id: 2,
-    title: "Live Music Series",
-    category: "Music Shows",
-    description: "Behind the scenes and on stage at local venues",
-    images: [
-      "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1506157786151-b8491531f063?w=800&h=600&fit=crop"
-    ],
-    year: "2023-2024",
-    slug: "live-music-series"
-  },
-  {
-    id: 3,
-    title: "Public Gatherings",
-    category: "Events",
-    description: "Community events, festivals, and public celebrations",
-    images: [
-      "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&h=600&fit=crop"
-    ],
-    year: "2024",
-    slug: "public-gatherings"
-  },
-  {
-    id: 5,
-    title: "Test",
-    category: "Events",
-    description: "Community events, festivals, and public celebrations",
-    images: [
-      "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&h=600&fit=crop"
-    ],
-    year: "2024",
-    slug: "public-gatherings"
   }
 ];

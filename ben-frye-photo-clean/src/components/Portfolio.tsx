@@ -32,14 +32,14 @@ export default function Portfolio({ onProjectSelect }: PortfolioProps) {
               className="group cursor-pointer"
               onClick={() => onProjectSelect(project)}
             >
-              <div className="relative overflow-hidden mb-6">
+              <div className="relative mb-6 rounded overflow-hidden">
                 <img 
-                  src={project.images[0]} 
+                  src={project.heroImage}
                   alt={project.title}
-                  className="w-full h-80 object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500"
+                  className="w-full h-80 object-cover transition-all duration-300 group-hover:scale-105 group-hover:brightness-75"
                 />
-                <div className="absolute inset-0 bg-white bg-opacity-0 group-hover:bg-opacity-10 transition-all duration-300 flex items-center justify-center">
-                  <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center space-x-2 text-gray-800">
+                <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+                  <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center space-x-2 text-white bg-black bg-opacity-50 px-4 py-2 rounded pointer-events-auto">
                     <Eye className="h-4 w-4 stroke-1" />
                     <span className="text-sm font-medium tracking-wider">VIEW PROJECT</span>
                   </div>
