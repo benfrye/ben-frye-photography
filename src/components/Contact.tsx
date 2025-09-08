@@ -89,7 +89,7 @@ export default function Contact() {
               {submitStatus === 'success' && (
                 <div className="flex items-center space-x-2 text-green-600 text-sm">
                   <CheckCircle className="h-4 w-4" />
-                  <span>Message sent successfully! I'll get back to you soon.</span>
+                  <span>Message sent successfully! I&apos;ll get back to you soon.</span>
                 </div>
               )}
               
