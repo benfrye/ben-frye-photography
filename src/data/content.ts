@@ -58,7 +58,7 @@ export const siteContent = {
   // Contact section
   contact: {
     title: "Get In Touch",
-    description: "Have a question or want to get in touch? I'd love to hear from you.",
+    description: "Have a question or want to get in touch? I&apos;d love to hear from you.",
     form: {
       namePlaceholder: "Name",
       emailPlaceholder: "Email", 
